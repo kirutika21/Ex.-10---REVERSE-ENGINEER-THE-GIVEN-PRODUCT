@@ -31,12 +31,17 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="912" height="743" alt="image" src="https://github.com/user-attachments/assets/fa9293a5-516d-4ddc-bfbc-d13512bbfe60" />
+
 
 ### Output:
+<img width="652" height="362" alt="image" src="https://github.com/user-attachments/assets/11acec51-434f-486c-8a20-c0fc44bc7b3a" />
 
 
-### Name:
-### Register Number:
+### Name:Kirutika.B
+### Register Number:26018917
 
 ## RESULT:
+
+
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
